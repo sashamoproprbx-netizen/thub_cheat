@@ -124,8 +124,8 @@ corner6.CornerRadius = UDim.new(0.3, 0)
 local imgmeme = Instance.new("ImageLabel", panel)
 imgmeme.Image = "rbxthumb://type=Asset&id=110484640961689&w=420&h=420"
 imgmeme.BorderSizePixel = 0
-imgmeme.Position = UDim2.new(0.622, 0, 0.02, 0)
-imgmeme.Size = UDim2.new(0.153, 0, 0.144, 0)
+imgmeme.Position = UDim2.new(0.741, 0, 0.674, 0)
+imgmeme.Size = UDim2.new(0.245, 0, 0.298, 0)
 local corner7 = Instance.new("UICorner", imgmeme)
 corner7.CornerRadius = UDim.new(0.3, 0)
 local linuxb = Instance.new("TextButton", panel)
